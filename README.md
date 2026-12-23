@@ -1,12 +1,13 @@
 
 <div align="center">
 
-# Hi there, I'm Tatev Margaryan 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Tatev+Margaryan+%F0%9F%91%8B;Junior+Full-Stack+Developer;Building+Modern+Web+Applications" alt="Typing SVG" />
 
-### Junior Full-Stack Web Developer
+<h3>Junior Full-Stack Web Developer</h3>
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Full-Stack+Web+Developer;React+%7C+TypeScript+%7C+Node.js;Building+and+Learning+Every+Day" />
+  <img src="https://img.shields.io/badge/Location-Yerevan%2C%20Armenia-58A6FF?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-8957E5?style=flat-square" />
 </p>
 
 <p>
@@ -14,11 +15,9 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:tatevikmargaryan596@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
-📍 Yerevan, Armenia
 
 </div>
 
@@ -26,88 +25,131 @@
 
 ## 👩‍💻 About Me
 
-I'm a Junior Full-Stack Web Developer interested in building modern, responsive and functional applications.
+Hello! I'm Tatev, a Junior Full-Stack Web Developer from Armenia.
 
-- 🎓 Studying Programming at Abovyan State Energy College.
-- 💻 Working with React, JavaScript, TypeScript and Node.js.
-- 🔧 Interested in both Frontend and Backend development.
+I'm passionate about building modern web applications, writing clean code, and exploring new technologies.
+
+- 🎓 Programming student at Abovyan State Energy College.
+- 💻 Interested in both Frontend and Backend development.
+- ⚛️ Working with React, JavaScript and TypeScript.
+- 🛠️ Building backend applications with Node.js and Express.js.
 - 🗄️ Working with SQL and NoSQL databases.
 - 🔐 Exploring Networking and Cybersecurity.
-- 🚀 Always learning and improving my development skills.
+- 🚀 Always learning, building and improving.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies & Tools
 
-### Frontend
+### Frontend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,reactnative" />
 </p>
 
-### Backend
+### Backend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-- REST API
+- REST API Development
 - JWT Authentication
+- CRUD Operations
+- MVC Architecture
 
 ### Databases
+
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis" />
 </p>
 
-### Tools & Technologies
+### Development Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,figma,vscode,androidstudio" />
 </p>
 
-- Docker — Basics
+- Git & GitHub
+- Docker — Basic knowledge
 - Kubernetes — Fundamentals
+- Figma
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍽️ Restaurant App (Android)
-[Repository](https://github.com/tatevikmargaryan596-hue/restaurant-app)
+### 🍽️ Restaurant App — Android
 
-- Developed a restaurant application.
-- Built with React, Node.js and TypeScript.
-- Designed a clean and user-friendly interface.
-- Installable Android APK available.
+**Technologies:** React, Node.js, TypeScript
 
-### 🛒 Online Shop
-[Repository](https://github.com/tatevikmargaryan596-hue/OnlineShop)
+<a href="https://github.com/tatevikmargaryan596-hue/restaurant-app">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-- Developed an online shopping web application.
-- Built with React, JavaScript, HTML and CSS.
+- Restaurant application for Android.
+- Modern and user-friendly interface.
+- Installable APK available on request.
+
+---
+
+### 🛒 Online Shop — Web Application
+
+**Technologies:** React, JavaScript, HTML, CSS
+
+<a href="https://github.com/tatevikmargaryan596-hue/OnlineShop">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+- Online shopping web application.
 - Responsive user interface.
+- Built with modern frontend technologies.
+
+---
 
 ### 🔐 Authentication System
-[Repository](https://github.com/tatevikmargaryan596-hue/auth-mongodb)
 
-- User registration and login system.
-- Node.js and MongoDB.
+**Technologies:** Node.js, MongoDB, JWT
+
+<a href="https://github.com/tatevikmargaryan596-hue/auth-mongodb">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+- User registration and login.
 - JWT-based authentication.
 - Protected routes.
+- MongoDB database integration.
+
+---
 
 ### 🏗️ MVC Application
-[Repository](https://github.com/tatevikmargaryan596-hue/MVC2)
 
-- JavaScript application using MVC architecture.
-- Separated models, views and controllers.
-- Focused on clean project structure.
+**Technologies:** JavaScript, MVC Architecture
+
+<a href="https://github.com/tatevikmargaryan596-hue/MVC2">
+  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+- JavaScript application based on MVC architecture.
+- Separation of Models, Views and Controllers.
+- Organized project structure.
 
 ---
 
 ## 📚 Currently Learning
 
-- 🌐 Computer Networks
-- 🔐 Cybersecurity fundamentals
-- 🐳 Docker and Kubernetes
-- 💻 Modern Web Technologies
-- 🎨 Figma and UI Design
+<p>
+  <img src="https://img.shields.io/badge/Networking-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cybersecurity-7B2CBF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square" />
+</p>
+
+- Computer Networks and Network Security.
+- Cybersecurity fundamentals.
+- Linux and command-line tools.
+- Docker and Kubernetes fundamentals.
+- Modern web development practices.
 
 ---
 
@@ -115,11 +157,17 @@ I'm a Junior Full-Stack Web Developer interested in building modern, responsive 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tatevikmargaryan596-hue&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<a href="https://github.com/tatevikmargaryan596-hue">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tatevikmargaryan596-hue&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatevikmargaryan596-hue&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/tatevikmargaryan596-hue">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tatevikmargaryan596-hue&layout=compact&theme=tokyonight&hide_border=true" />
+</a>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=tatevikmargaryan596-hue&theme=tokyonight&hide_border=true" />
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=tatevikmargaryan596-hue&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -127,29 +175,31 @@ I'm a Junior Full-Stack Web Developer interested in building modern, responsive 
 
 ## 🌍 Languages
 
-- 🇦🇲 Armenian — Native
-- 🇷🇺 Russian — C1
-- 🇬🇧 English — B2
-- 🇺🇦 Ukrainian — A2
+| Language | Level |
+|---|---|
+| 🇦🇲 Armenian | Native |
+| 🇷🇺 Russian | C1 |
+| 🇬🇧 English | B2 |
+| 🇺🇦 Ukrainian | A2 |
 
 ---
 
-## 📫 Contact Me
-
-<p align="center">
-  <a href="mailto:tatevikmargaryan596@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/tatevikmargaryan596-hue">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+## 📫 Let's Connect
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+<a href="mailto:tatevikmargaryan596@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-*Keep learning. Keep building. Keep growing.*
+<a href="https://github.com/tatevikmargaryan596-hue">
+  <img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💡 Learn. Build. Improve.
+
+*Thanks for visiting my profile!*
 
 </div>
-

@@ -1,4 +1,4 @@
-```md
+
 <div align="center">
 
 # Hi there, I'm Tatev Margaryan 👋
@@ -152,4 +152,4 @@ I'm a Junior Full-Stack Web Developer interested in building modern, responsive 
 *Keep learning. Keep building. Keep growing.*
 
 </div>
-```
+

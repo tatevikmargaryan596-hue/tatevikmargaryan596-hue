@@ -9,11 +9,12 @@
 
 <br/><br/>
 
-<a href="https://github.com/tatevikmargaryan596-hue">
-<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+<a href="https://github.com/tatevikmargaryan596-hue" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="mailto:tatevikmargaryan596@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tatevikmargaryan596@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -201,14 +202,18 @@ Programming | 2023 – 2027 (Expected)
 
 <div align="center">
 
-<a href="mailto:tatevikmargaryan596@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-tatevikmargaryan596%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://github.com/tatevikmargaryan596-hue" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Visit_My_Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=tatevikmargaryan596@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-Send_Me_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<a href="https://github.com/tatevikmargaryan596-hue">
-<img src="https://img.shields.io/badge/GITHUB-tatevikmargaryan596--hue-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="mailto:tatevikmargaryan596@gmail.com">
+tatevikmargaryan596@gmail.com
 </a>
 
 <br/><br/>
